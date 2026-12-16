@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4faff">
+  <meta name="description" content="MEDORA — современная клиника. Диагностика, консультации специалистов и забота о здоровье.">
+  <title>MEDORA — современная клиника</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="MEDORA Hospital — на главную">
+        <img class="brand-logo" src="assets/medora-logo.webp" alt="MEDORA Hospital">
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <a href="#services">Направления</a>
+        <a href="#about">Клиника</a>
+        <a href="#doctors">Специалисты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="top-cta" href="#appointment"><span>Записаться</span></a>
+    </div>
+  </header>
+
+  <aside class="section-rail" aria-label="Навигация по странице">
+    <a class="rail-link is-active" href="#hero" data-label="Главная" aria-label="Главная" aria-current="location"><i></i><span>Главная</span></a>
+    <a class="rail-link" href="#services" data-label="Направления" aria-label="Направления"><i></i><span>Направления</span></a>
+    <a class="rail-link" href="#about" data-label="О клинике" aria-label="О клинике"><i></i><span>О клинике</span></a>
+    <a class="rail-link" href="#doctors" data-label="Специалисты" aria-label="Специалисты"><i></i><span>Специалисты</span></a>
+    <a class="rail-link" href="#appointment" data-label="Запись" aria-label="Запись"><i></i><span>Запись</span></a>
+    <a class="rail-link" href="#contacts" data-label="Контакты" aria-label="Контакты"><i></i><span>Контакты</span></a>
+  </aside>
+
+  <main id="main">
+    <section class="hero page-section" id="hero" data-section="Главная">
+      <div class="hero-image" role="img" aria-label="Врач в современной медицинской клинике"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-content wrap">
+        
+        <h1>ЗДОРОВЬЕ<br><em>В ФОКУСЕ.</em></h1>
+        <p class="hero-lead">Точность современной медицины.<br>Внимание, которое чувствуешь.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#appointment">Записаться на приём</a>
+          <a class="btn btn-outline" href="#services">Изучить направления <span>↓</span></a>
+        </div>
+      </div>
+</section>
+
+    <section class="intro-band page-section" id="intro" data-section="О нас">
+      <div class="wrap intro-inner reveal">
+        
+        <p>Мы объединили <strong>опыт специалистов</strong>, современные технологии и человеческое отношение, чтобы забота о здоровье стала понятной частью жизни.</p>
+      </div>
+    </section>
+
+    <section class="services page-section" id="services" data-section="Направления">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div><h2>ВСЁ ВАЖНОЕ.<br><em>В ОДНОМ МЕСТЕ.</em></h2></div>
+          <p>От профилактического осмотра до точной диагностики. Выберите направление — мы поможем найти нужного специалиста.</p>
+        </div>
+        <div class="services-grid">
+          <a class="service-tile tile-large reveal" href="#appointment" style="--tile-image:url('https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?auto=format&fit=crop&w=1200&q=85')">
+            <span class="tile-tag">НАПРАВЛЕНИЕ 01 <b>ТЕРАПИЯ</b></span><span class="tile-number">01</span><div class="tile-copy"><h3>ТЕРАПИЯ</h3><p>Первичная консультация, профилактика и комплексное наблюдение.</p></div>
+          </a>
+          <a class="service-tile reveal" href="#appointment" style="--tile-image:url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85')">
+            <span class="tile-tag">НАПРАВЛЕНИЕ 02 <b>ДИАГНОСТИКА</b></span><span class="tile-number">02</span><div class="tile-copy"><h3>ДИАГНОСТИКА</h3><p>Обследования и лабораторные анализы.</p></div>
+          </a>
+          <a class="service-tile reveal" href="#appointment" style="--tile-image:url('https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1000&q=85')">
+            <span class="tile-tag">НАПРАВЛЕНИЕ 03 <b>КАРДИОЛОГИЯ</b></span><span class="tile-number">03</span><div class="tile-copy"><h3>КАРДИОЛОГИЯ</h3><p>Консультации и обследование сердечно-сосудистой системы.</p></div>
+          </a>
+          <a class="service-tile reveal" href="#appointment" style="--tile-image:url('https://images.unsplash.com/photo-1551190822-a9333d879b1f?auto=format&fit=crop&w=1000&q=85')">
+            <span class="tile-tag">НАПРАВЛЕНИЕ 04 <b>НЕВРОЛОГИЯ</b></span><span class="tile-number">04</span><div class="tile-copy"><h3>НЕВРОЛОГИЯ</h3><p>Помощь при заболеваниях нервной системы.</p></div>
+          </a>
+          <a class="service-tile reveal" href="#appointment" style="--tile-image:url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=85')">
+            <span class="tile-tag">НАПРАВЛЕНИЕ 05 <b>СТОМАТОЛОГИЯ</b></span><span class="tile-number">05</span><div class="tile-copy"><h3>СТОМАТОЛОГИЯ</h3><p>Профилактика и забота о здоровье улыбки.</p></div>
+          </a>
+          <a class="service-tile tile-more reveal" href="#appointment">
+            <span class="tile-tag">НЕ УВЕРЕНЫ, ЧТО ВЫБРАТЬ?</span><div class="more-symbol">+</div><div class="tile-copy"><h3>НАЙДЁМ<br>ВАШЕ РЕШЕНИЕ</h3><p>Оставьте заявку, и администратор подскажет, с чего начать.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature page-section" id="about" data-section="О клинике">
+      <div class="feature-photo" role="img" aria-label="Медицинская команда в клинике"></div>
+      <div class="feature-frame"></div>
+      <div class="feature-card reveal">
+        
+        <h2>МЕДИЦИНА,<br><em>КОТОРОЙ МОЖНО</em><br>ДОВЕРЯТЬ.</h2>
+        <p>Для нас качественная помощь начинается с внимательного разговора. Мы объясняем каждый этап, отвечаем на вопросы и вместе с пациентом определяем дальнейший план.</p>
+        
+      </div>
+      <span class="feature-index">M / 03</span>
+    </section>
+
+    <section class="doctors page-section" id="doctors" data-section="Специалисты">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div><h2>ЗАБОТА — ЭТО<br><em>ЛИЧНОСТИ.</em></h2></div>
+          <p>Познакомьтесь со специалистами, которые будут сопровождать вас на пути к здоровью.</p>
+        </div>
+        <div class="doctor-grid">
+          <article class="doctor-card reveal"><div class="doctor-photo"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=85" alt="Портрет врача-мужчины" loading="lazy"><span>MEDORA / TEAM 01</span></div><div class="doctor-info"><div><small>ТЕРАПЕВТ</small><h3>АЛЕКСАНДР<br>ВОЛКОВ</h3></div><a href="#appointment" aria-label="Записаться к Александру Волкову">ЗАПИСАТЬСЯ</a></div></article>
+          <article class="doctor-card reveal"><div class="doctor-photo"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85" alt="Портрет врача-женщины" loading="lazy"><span>MEDORA / TEAM 02</span></div><div class="doctor-info"><div><small>КАРДИОЛОГ</small><h3>ЕЛЕНА<br>СМИРНОВА</h3></div><a href="#appointment" aria-label="Записаться к Елене Смирновой">ЗАПИСАТЬСЯ</a></div></article>
+          <article class="doctor-card reveal"><div class="doctor-photo"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=85" alt="Портрет врача-мужчины" loading="lazy"><span>MEDORA / TEAM 03</span></div><div class="doctor-info"><div><small>НЕВРОЛОГ</small><h3>МИХАИЛ<br>ОРЛОВ</h3></div><a href="#appointment" aria-label="Записаться к Михаилу Орлову">ЗАПИСАТЬСЯ</a></div></article>
+        </div>
+        <p class="demo-note">Имена и фотографии специалистов — демонстрационные материалы. Замените их на подтверждённые данные клиники.</p>
+      </div>
+    </section>
+
+    <section class="appointment page-section" id="appointment" data-section="Запись">
+      <div class="appointment-bg"></div>
+      <div class="wrap appointment-layout">
+        <div class="appointment-copy reveal"><h2>НАЧНИТЕ<br><em>С ЗАБОТЫ.</em></h2><p>Расскажите, что вам нужно. Мы свяжемся с вами, уточним детали и поможем выбрать удобное время.</p><div class="appointment-foot"><span class="live-dot"></span> АДМИНИСТРАТОР ОТВЕТИТ В РАБОЧЕЕ ВРЕМЯ</div></div>
+        <form class="booking-form reveal" id="booking-form">
+          <div class="form-head"><span>MEDORA / APPOINTMENT</span><b>ЗАЯВКА <i>№ 001</i></b></div>
+          <h3>ЗАПИСАТЬСЯ<br>НА КОНСУЛЬТАЦИЮ</h3>
+          <label for="name">ВАШЕ ИМЯ<input id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться?" required></label>
+          <label for="phone">ТЕЛЕФОН<input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+          <label for="direction">НАПРАВЛЕНИЕ<select id="direction" name="direction"><option value="">Выберите направление</option><option>Терапия</option><option>Диагностика</option><option>Кардиология</option><option>Неврология</option><option>Стоматология</option><option>Нужна помощь с выбором</option></select></label>
+          <button class="btn btn-red submit-btn" type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+          <p class="form-legal">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="contacts page-section" id="contacts" data-section="Контакты">
+      <div class="wrap contacts-layout">
+        <div class="contacts-copy reveal"><h2>МЫ<br><em>РЯДОМ.</em></h2><p>Будем рады ответить на вопросы и помочь с записью.</p><div class="contact-lines"><div><small>ТЕЛЕФОН</small><a href="tel:+78000000000">8 800 000-00-00</a></div><div><small>ЭЛЕКТРОННАЯ ПОЧТА</small><a href="mailto:hello@medora.example">hello@medora.example</a></div><div><small>АДРЕС</small><span>Укажите адрес вашей клиники</span></div></div></div>
+        <div class="contact-visual reveal"><div class="contact-image"></div><div class="contact-overlay"><span>MEDORA / LOCATION</span><b>ВАШЕ МЕСТО<br>ЗДОРОВЬЯ.</b><small>Здесь можно разместить карту и точный адрес клиники.</small></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-top"><a class="brand" href="#top" aria-label="MEDORA Hospital — наверх"><img class="brand-logo brand-logo-footer" src="assets/medora-logo.webp" alt="MEDORA Hospital"></a><p>МЕДИЦИНА С ВНИМАНИЕМ<br>К ЧЕЛОВЕКУ.</p><a class="back-top" href="#top" aria-label="Вернуться в начало страницы">НАВЕРХ</a></div>
+    <div class="wrap footer-bottom"><span>© 2026 MEDORA. ДЕМО-ВЕРСИЯ САЙТА.</span><span>ПЕРСОНАЛЬНЫЕ ДАННЫЕ · ПРАВОВАЯ ИНФОРМАЦИЯ</span><span>DESIGNED TO CARE.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
